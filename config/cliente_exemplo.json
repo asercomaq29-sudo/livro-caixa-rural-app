@@ -1,0 +1,12 @@
+{
+  "produtor": {
+    "nome": "NOME COMPLETO DO PRODUTOR",
+    "documento": "000.000.000-00"
+  },
+  "enderecos": {
+    "fazenda": ["PRIMAVERA", "ZONA RURAL", "BR 365"],
+    "pessoal": ["TIPUANA", "MORADA DO SOL"],
+    "ceps_fazenda": [],
+    "ceps_pessoal": ["38415468"]
+  }
+}
